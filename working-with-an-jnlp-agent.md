@@ -1,1 +1,1 @@
-> stub, will fill it later.
+ref to [jenkins wiki](https://wiki.jenkins.io/display/JENKINS/Docker+Plugin)
